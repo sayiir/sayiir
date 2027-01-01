@@ -161,7 +161,7 @@ jobs:
 
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
         with:
-          version: 11.29.1
+          version: 11.29.2
 
       # Node 24+ ships npm >= 11.5.1 which supports OIDC trusted publishing.
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
@@ -197,11 +197,11 @@ jobs:
           targets: wasm32-unknown-unknown
 
       - name: Install wasm-pack
-        uses: taiki-e/install-action@f7a0ade6283cba1cf89c6a0e23d891a4ad631443 # wasm-pack
+        uses: taiki-e/install-action@a77e2fb894fa99cd9a30dbeb60f05afa86282767 # wasm-pack
 
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
         with:
-          version: 11.29.1
+          version: 11.29.2
 
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
@@ -255,7 +255,7 @@ jobs:
 
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
         with:
-          version: 11.29.1
+          version: 11.29.2
 
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:

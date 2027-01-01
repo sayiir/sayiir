@@ -103,7 +103,7 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
         with:
-          version: 11.29.1
+          version: 11.29.2
 
       - name: Install dependencies
         working-directory: sayiir-nodejs
