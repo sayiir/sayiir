@@ -26,8 +26,8 @@ clap = { version = "4", features = ["derive", "env"] }
 
 # Measurement
 hdrhistogram = "7"
-metrics = "0.24"
-metrics-exporter-prometheus = { version = "0.18", default-features = false, features = ["http-listener"] }
+metrics = "0.25"
+metrics-exporter-prometheus = { version = "0.19", default-features = false, features = ["http-listener"] }
 
 # Reporting + HTTP client for Prometheus snapshot
 serde = { version = "1", features = ["derive"] }
